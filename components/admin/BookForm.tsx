@@ -154,8 +154,8 @@ export function BookForm({ book, onCancel, onSuccess }: BookFormProps) {
           <Field label="Autor" field="author" required errors={fieldErrors}>
             <input {...inputProps("author")} required />
           </Field>
-          <Field label="ISBN" field="isbn" required errors={fieldErrors}>
-            <input {...inputProps("isbn")} required inputMode="numeric" className={`${inputClassName} font-mono`} />
+          <Field label="ISBN" field="isbn" errors={fieldErrors}>
+            <input {...inputProps("isbn")} inputMode="numeric" className={`${inputClassName} font-mono`} />
           </Field>
           <Field label="Editorial" field="publisher" errors={fieldErrors}>
             <input {...inputProps("publisher")} />

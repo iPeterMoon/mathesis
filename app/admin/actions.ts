@@ -46,7 +46,7 @@ const optionalText = (value: string) => value.trim() || undefined;
 // Convierte los valores del formulario (strings) al formato que espera el schema
 const parseBookForm = (values: BookFormValues) =>
   bookSchema.safeParse({
-    isbn: values.isbn.trim(),
+    isbn: optionalText(values.isbn),
     title: values.title.trim(),
     author: values.author.trim(),
     publisher: optionalText(values.publisher),
@@ -119,6 +119,7 @@ export async function updateBookAction(
     await updateBook(id, {
       ...data,
       // Si el usuario vació un campo opcional, se guarda como null
+      isbn: data.isbn ?? { set: null },
       publisher: data.publisher ?? null,
       language: data.language ?? null,
       description: data.description ?? null,

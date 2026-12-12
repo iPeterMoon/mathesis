@@ -1,7 +1,7 @@
 import * as z from 'zod';
 
 export const bookSchema = z.object({
-  isbn: z.string().nonempty({ message: 'ISBN is required' }),
+  isbn: z.string().nonempty().max(17).optional(),
   title: z.string().nonempty({ message: 'Title is required' }),
   author: z.string().nonempty({ message: 'Author is required' }),
   stock: z.number().int().nonnegative({ message: 'Stock must be a non-negative integer' }),

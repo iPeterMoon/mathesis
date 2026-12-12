@@ -8,7 +8,7 @@ import { BookForm } from "@/components/admin/BookForm";
 
 export type BookRow = {
   id: string;
-  isbn: string;
+  isbn: string | null;
   title: string;
   author: string;
   publisher: string | null;

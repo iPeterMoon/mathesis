@@ -9,7 +9,7 @@ export type CartItem = {
 };
 
 export type CreateBookDTO = {
-    isbn: string;
+    isbn?: string;
     title: string;
     author: string;
     stock: number;

@@ -14,7 +14,7 @@ datasource db {
 
 model Book {
   id            String   @id @default(cuid())
-  isbn          String   @unique
+  isbn          String?   @unique
   title         String
   description   String?
   author        String

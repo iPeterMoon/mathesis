@@ -45,7 +45,7 @@ export default async function BookDetailPage({ params }: BookPageProps) {
     { label: "Editorial", value: book.publisher ?? "—" },
     { label: "Idioma", value: book.language ?? "—" },
     { label: "Páginas", value: book.pageCount ? String(book.pageCount) : "—" },
-    { label: "ISBN", value: book.isbn },
+    { label: "ISBN", value: book.isbn ?? "—" },
   ];
 
   return (
