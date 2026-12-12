@@ -118,6 +118,7 @@ export function BookForm({ book, onCancel, onSuccess }: BookFormProps) {
               }}
               onUploadError={(error) => {
                 setIsUploading(false);
+                console.error("UploadThing error:", error);
                 setFieldErrors((prev) => ({
                   ...prev,
                   coverImageUrl: [
